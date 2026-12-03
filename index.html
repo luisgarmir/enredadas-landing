@@ -292,10 +292,14 @@ footer a { color: var(--on-dark); }
   .hero { padding: 40px 0 70px; }
   .hero-grid, .section-head, .about-grid, .book-grid, .panel, .gallery-head { grid-template-columns: 1fr; gap: 36px; }
   .panel { gap: 0; }
-  .arch { max-width: 380px; }
-  .arch .tag { position: static; margin: 14px auto 0; width: fit-content; text-align: center; }
-  .arch { margin-right: 0; }
-  .arch svg { max-width: 280px; margin: 0 auto; }
+  /* En celular el dibujo va arriba, a la derecha del titular, para que se vea al abrir la página */
+  .hero-grid { position: relative; }
+  .arch { position: absolute; top: 0; right: 0; width: 33%; max-width: 160px; margin: 0; z-index: 0; }
+  .arch svg { max-width: none; width: 100%; margin: 0; }
+  .arch .tag { display: none; }
+  .hero-grid > div:first-child { position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(44px, 13vw, 76px); max-width: 62%; margin-bottom: 8px; }
+  .hero p.lead { margin-top: 20px; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 520px) {
