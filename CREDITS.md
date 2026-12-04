@@ -5,8 +5,10 @@ Fotos de referencia de [Unsplash](https://unsplash.com) (licencia Unsplash: uso 
 | Archivo | Foto en Unsplash |
 |---|---|
 | images/unas.jpg | photo-1610992015762-45dca7fa3a85 |
-| images/pies.jpg | photo-1519415510236-718bdfcd89c8 |
-| images/pestanas.jpg | photo-1589710751893-f9a6770ad71b |
-| images/maquillaje.jpg | photo-1709477542149-f4e0e21d590b |
+| images/pies.jpg | Foto real de Dennis (catálogo), editada con GIMP |
+| images/pestanas.jpg | Foto real de Dennis (catálogo), editada con GIMP |
+| images/maquillaje.jpg | Foto real de Dennis (catálogo), editada con GIMP |
 
 Ver cada una en `https://unsplash.com/photos/<id>` (el ID es lo que va después de `photo-`, solo como referencia; el nombre del fotógrafo aparece en esa página).
+
+`images/dennis.jpg` es el retrato de Dennis, tomado de su catálogo. Las fotos de pies, pestañas y maquillaje son de su trabajo; solo `unas.jpg` sigue siendo de Unsplash.
